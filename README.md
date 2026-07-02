@@ -34,3 +34,4 @@ To run this project locally, ensure you have Python 3.8+ installed, along with t
 
 ```bash
 pip install opencv-python numpy scikit-learn joblib
+python app.py
